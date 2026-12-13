@@ -1,0 +1,33 @@
+# Datasets
+data/raw/
+data/processed/
+
+# Python-generated files
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Environment variables and credentials
+.env
+
+# Trained models
+*.pt
+*.pth
+
+# MLflow experiment outputs
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Testing cache
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
