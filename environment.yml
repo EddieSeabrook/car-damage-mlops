@@ -1,0 +1,13 @@
+name: car-damage
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pandas
+  - pillow
+  - numpy
+  - jupyterlab
+  - matplotlib
+  - scikit-learn
+prefix: C:\Users\User\miniconda3\envs\car-damage
